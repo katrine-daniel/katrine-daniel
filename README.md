@@ -10,21 +10,12 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/katrine-daniel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/katrine-daniel"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://katrine-daniel.github.io/Katrine-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="mailto:alicekatrine23@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://komarev.com/ghpvc/?username=katrine-daniel&label=Profile%20views&color=7C3AED&style=for-the-badge" alt="Profile views">
 </p>
-
-<p align="center"><i>"Design is not just what it looks like and feels like. Design is how it works."</i> — Steve Jobs</p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
 
 ## 👩‍💻 About Me
-
-<table>
-<tr>
-<td width="60%" valign="top">
 
 - 💡 I build **secure, production-ready web apps** with TypeScript, React and Node.js — and design them end-to-end in Figma
 - 💼 **Software Designer** at Praxis Services Pvt. Ltd, Gurugram
@@ -33,41 +24,46 @@
 - 🎮 Also into game dev & 3D — Unity, Unreal Engine 5, Blender
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/katrine-daniel) or [email](mailto:alicekatrine23@gmail.com)
 
-</td>
-<td width="40%" valign="top">
-
-```ts
-const katrine = {
-  role: "Software Designer",
-  location: "Gurugram, India",
-  code: ["TypeScript", "Python", "SQL"],
-  stack: ["React", "Next.js", "NestJS"],
-  design: ["Figma", "Adobe XD"],
-  openTo: "SWE & frontend roles",
-};
-```
-
-</td>
-</tr>
-</table>
-
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
 
 ## ⚡ Tech Stack
 
 <p align="center"><b>Languages</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,html,css,c,cpp,java&perline=8" alt="Languages">
+  <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" title="TypeScript" alt="TypeScript">
+  <img src="https://skillicons.dev/icons?i=js" width="48" height="48" title="JavaScript" alt="JavaScript">
+  <img src="https://skillicons.dev/icons?i=python" width="48" height="48" title="Python" alt="Python">
+  <img src="https://skillicons.dev/icons?i=html" width="48" height="48" title="HTML5" alt="HTML5">
+  <img src="https://skillicons.dev/icons?i=css" width="48" height="48" title="CSS3" alt="CSS3">
+  <img src="https://skillicons.dev/icons?i=c" width="48" height="48" title="C" alt="C">
+  <img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" title="C++" alt="C++">
+  <img src="https://skillicons.dev/icons?i=java" width="48" height="48" title="Java" alt="Java">
 </p>
 
 <p align="center"><b>Frontend &amp; Backend</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,nestjs,prisma,postgres,supabase&perline=8" alt="Frontend and backend">
+  <img src="https://skillicons.dev/icons?i=react" width="48" height="48" title="React" alt="React">
+  <img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" title="Next.js" alt="Next.js">
+  <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" title="Tailwind CSS" alt="Tailwind CSS">
+  <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" title="Node.js" alt="Node.js">
+  <img src="https://skillicons.dev/icons?i=nestjs" width="48" height="48" title="NestJS" alt="NestJS">
+  <img src="https://skillicons.dev/icons?i=prisma" width="48" height="48" title="Prisma" alt="Prisma">
+  <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" title="PostgreSQL" alt="PostgreSQL">
+  <img src="https://skillicons.dev/icons?i=supabase" width="48" height="48" title="Supabase" alt="Supabase">
 </p>
 
 <p align="center"><b>Tools, Design &amp; 3D</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vscode,figma,xd,unity,unreal,blender&perline=10" alt="Tools and design">
+  <img src="https://skillicons.dev/icons?i=git" width="48" height="48" title="Git" alt="Git">
+  <img src="https://skillicons.dev/icons?i=github" width="48" height="48" title="GitHub" alt="GitHub">
+  <img src="https://skillicons.dev/icons?i=githubactions" width="48" height="48" title="GitHub Actions" alt="GitHub Actions">
+  <img src="https://skillicons.dev/icons?i=docker" width="48" height="48" title="Docker" alt="Docker">
+  <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" title="VS Code" alt="VS Code">
+  <img src="https://skillicons.dev/icons?i=figma" width="48" height="48" title="Figma" alt="Figma">
+  <img src="https://skillicons.dev/icons?i=xd" width="48" height="48" title="Adobe XD" alt="Adobe XD">
+  <img src="https://skillicons.dev/icons?i=unity" width="48" height="48" title="Unity" alt="Unity">
+  <img src="https://skillicons.dev/icons?i=unreal" width="48" height="48" title="Unreal Engine" alt="Unreal Engine">
+  <img src="https://skillicons.dev/icons?i=blender" width="48" height="48" title="Blender" alt="Blender">
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
