@@ -1,66 +1,63 @@
-# Hi, I'm Katrine Daniel 👋
+<h1 align="center">&gt; Hello, World! I'm Katrine Daniel</h1>
 
-**Software Designer & Full-Stack Developer** — I build secure, production-ready web applications with TypeScript, React and Node.js, and design them end-to-end in Figma.
+<p align="center"><b>Software Designer &amp; Full-Stack Developer @ Praxis Services</b></p>
 
-- 💼 Software Designer at **Praxis Services Pvt. Ltd**, Gurgaon (Jun 2025 – present)
-- 🎓 B.Tech in Computer Science (iOS specialization), **SGT University** — expected 2027
-- 🧑‍🏫 Trained 50+ students in WCAG-compliant UI/UX as a UI/UX trainer
-- 📫 [alicekatrine23@gmail.com](mailto:alicekatrine23@gmail.com) · [LinkedIn](https://www.linkedin.com/in/katrine-daniel) · [Portfolio](https://katrine-daniel.github.io/Katrine-Portfolio/)
+<p align="center"><i>Gurugram, India</i></p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/katrine-daniel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/katrine-daniel"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://katrine-daniel.github.io/Katrine-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="mailto:alicekatrine23@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-## ⭐ Featured project
-
-### [OPERAFlow](https://github.com/katrine-daniel/OPERAFlow) — travel operations platform
-
-One secure backend, database, audit trail and reporting engine for a travel business's day-to-day operations.
-
-- **Booking registry** for online (API / webhook / export) and offline (supplier, direct hotel, email) bookings, with duplicate detection, missing-data checks, margin and reconciliation
-- **Daily operations reports**: scheduled, timezone-aware Excel/PDF with delivery history
-- **Supplier follow-ups**: Gmail / Microsoft 365 thread tracking with automatic reminders
-- **Booking-site test automation** with Playwright journeys against a sandbox
-- Role-based access control, audit log, encrypted credentials
-- **145 unit/integration tests + 9 browser E2E tests**
-
-**Stack:** NestJS · Next.js 15 · TypeScript · Prisma · PostgreSQL · Tailwind CSS · Playwright · Docker
-
-▶️ **[Interactive demo](https://katrine-daniel.github.io/OPERAFlow/)** — runs in your browser with sample data
+<p align="center"><i>"Design is not just what it looks like and feels like. Design is how it works."</i> — Steve Jobs</p>
 
 ---
 
-## 🚀 More projects
+### 🛠️ About Me
+
+- 💡 I build secure, production-ready web apps with TypeScript, React and Node.js — and design them end-to-end in Figma
+- 🎓 B.Tech in Computer Science (iOS specialization), SGT University — expected 2027
+- 🧑‍🏫 Trained 50+ students in WCAG-compliant UI/UX
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/katrine-daniel)
+
+### ⚡ Tech Stack
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat&logo=blender&logoColor=white)
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=katrine-daniel&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak stats">
+</p>
+
+---
+
+### 🚀 Featured Projects
 
 | Project | What it is | Stack | Live |
 | --- | --- | --- | --- |
-| [**PeopleOS (TalentNest)**](https://github.com/katrine-daniel/TalentNest) | HR operations platform — employee records, service desk, leave approvals, onboarding, workflow automation, analytics, role-based permissions | React · TypeScript · Supabase · Playwright | [Demo](https://katrine-daniel.github.io/TalentNest/) |
-| [**Print N Craft**](https://github.com/katrine-daniel/PRINT-N-CRAFT) | Client website for a Gurugram printing & signage business, with service catalogue and an estimate calculator that sends quotes to WhatsApp | React · Vite · Tailwind CSS | [Site](https://print-n-craft.vercel.app) |
-| [**Mobility-Aware WSN**](https://github.com/katrine-daniel/WirelessTCP) | Wireless sensor network simulator measuring how node mobility affects delivery and delay, with ML link-failure prediction and a live dashboard | Python · scikit-learn · Streamlit · NetworkX | — |
-| [**Portfolio**](https://github.com/katrine-daniel/Katrine-Portfolio) | My game dev & design portfolio — Unity, Unreal Engine 5, Blender, UI/UX | HTML · Tailwind CSS · JavaScript | [Site](https://katrine-daniel.github.io/Katrine-Portfolio/) |
-
----
-
-## 🛠️ Tech stack
-
-**Languages:** TypeScript · JavaScript · Python · SQL · familiar with C, C++, Java
-**Frontend:** React · Next.js · React Native · Tailwind CSS · HTML/CSS
-**Backend & data:** Node.js · NestJS · Prisma · PostgreSQL · Supabase
-**Testing & DevOps:** Playwright · GitHub Actions · Docker · Git
-**Design:** Figma · Adobe XD · design systems · WCAG 2.1 accessibility
-**Also:** Unity · Unreal Engine 5 · Blender
-
----
-
-## 💼 Experience
-
-| Role | Company | When |
-| --- | --- | --- |
-| Software Designer | Praxis Services Pvt. Ltd | Jun 2025 – present |
-| UI/UX Trainer | Zaalima Development | Mar 2025 – Dec 2025 |
-| COO | Apna Vehicle | Nov 2024 – Nov 2025 |
-| Designer Intern | Zidio Development | Feb 2025 – May 2025 |
-| VFX Designer | Digiscape | May 2024 – Aug 2024 |
-| UI/UX Designer | Craftenza | May 2024 – Jun 2024 |
-| Frontend Developer Intern | InternPe | Apr 2024 – May 2024 |
+| [**OPERAFlow**](https://github.com/katrine-daniel/OPERAFlow) | Travel operations platform — booking registry, daily ops reports, supplier follow-ups, RBAC and audit log; 145 unit/integration + 9 E2E tests | NestJS · Next.js · Prisma · PostgreSQL | [Demo](https://katrine-daniel.github.io/OPERAFlow/) |
+| [**PeopleOS (TalentNest)**](https://github.com/katrine-daniel/TalentNest) | HR operations platform — employee records, service desk, leave approvals, onboarding, analytics | React · TypeScript · Supabase | [Demo](https://katrine-daniel.github.io/TalentNest/) |
+| [**Print N Craft**](https://github.com/katrine-daniel/PRINT-N-CRAFT) | Website for a Gurugram printing business, with an estimate calculator that sends quotes to WhatsApp | React · Vite · Tailwind CSS | [Site](https://print-n-craft.vercel.app) |
+| [**Mobility-Aware WSN**](https://github.com/katrine-daniel/WirelessTCP) | Wireless sensor network simulator with ML link-failure prediction and a live dashboard | Python · scikit-learn · Streamlit | — |
 
 ---
 
