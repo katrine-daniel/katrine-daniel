@@ -83,10 +83,6 @@
   <img src="https://streak-stats.demolab.com?user=katrine-daniel&theme=radical&hide_border=true&background=0D1117" alt="GitHub streak stats">
 </p>
 
-<p align="center">
-  <img src="https://github-trophies.vercel.app/?username=katrine-daniel&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="Trophies">
-</p>
-
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
 
 ## 🚀 Featured Projects
