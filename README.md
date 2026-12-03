@@ -18,9 +18,8 @@
 ## 👩‍💻 About Me
 
 - 💡 I build **secure, production-ready web apps** with TypeScript, React and Node.js — and design them end-to-end in Figma
-- 💼 **Software Designer** at Praxis Services Pvt. Ltd, Gurugram
+- 💼 **Software Engineer** at Praxis Services Pvt. Ltd, Gurugram
 - 🎓 **B.Tech in Computer Science** (iOS specialization), SGT University — 2027
-- 🧑‍🏫 Trained **50+ students** in WCAG-compliant UI/UX
 - 🎮 Also into game dev & 3D — Unity, Unreal Engine 5, Blender
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/katrine-daniel) or [email](mailto:alicekatrine23@gmail.com)
 
@@ -82,10 +81,6 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=katrine-daniel&theme=radical&hide_border=true&background=0D1117" alt="GitHub streak stats">
-</p>
-
-<p align="center">
-  <img src="https://github-trophies.vercel.app/?username=katrine-daniel&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="Trophies">
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
