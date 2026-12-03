@@ -1,8 +1,12 @@
-<h1 align="center">&gt; Hello, World! I'm Katrine Daniel</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:2563EB&height=200&section=header&text=Hi,%20I'm%20Katrine%20Daniel&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Designer%20%26%20Full-Stack%20Developer&descSize=18&descAlignY=58&animation=fadeIn" alt="Hi, I'm Katrine Daniel" width="100%">
+</p>
 
-<p align="center"><b>Software Designer &amp; Full-Stack Developer @ Praxis Services</b></p>
-
-<p align="center"><i>Gurugram, India</i></p>
+<p align="center">
+  <a href="https://github.com/katrine-daniel">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=520&lines=Building+secure%2C+production-ready+web+apps;TypeScript+%C2%B7+React+%C2%B7+Node.js+%C2%B7+NestJS;Designing+end-to-end+in+Figma;%F0%9F%93%8D+Gurugram%2C+India+%C2%B7+%40+Praxis+Services" alt="Typing intro">
+  </a>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/katrine-daniel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -62,3 +66,7 @@
 ---
 
 <p align="center"><i>Open to software engineering and frontend roles — feel free to reach out.</i></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:7C3AED&height=120&section=footer" alt="" width="100%">
+</p>
