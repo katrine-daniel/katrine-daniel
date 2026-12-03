@@ -75,8 +75,13 @@ const katrine = {
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=katrine-daniel&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&include_all_commits=true&count_private=true" height="170" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=katrine-daniel&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" height="170" alt="Top languages">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=katrine-daniel&theme=tokyonight" width="100%" alt="GitHub profile details">
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=katrine-daniel&theme=tokyonight" height="165" alt="GitHub stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=katrine-daniel&theme=tokyonight" height="165" alt="Top languages by repo">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=katrine-daniel&theme=tokyonight" height="165" alt="Top languages by commit">
 </p>
 
 <p align="center">
@@ -84,23 +89,12 @@ const katrine = {
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=katrine-daniel&theme=react-dark&hide_border=true&bg_color=0D1117&color=C084FC&line=DB2777&point=FFFFFF&area=true" width="100%" alt="Contribution graph">
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=katrine-daniel&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="Trophies">
+  <img src="https://github-trophies.vercel.app/?username=katrine-daniel&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="Trophies">
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
 
 ## 🚀 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/katrine-daniel/OPERAFlow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=katrine-daniel&repo=OPERAFlow&theme=radical&hide_border=true&bg_color=0D1117" alt="OPERAFlow"></a>
-  <a href="https://github.com/katrine-daniel/TalentNest"><img src="https://github-readme-stats.vercel.app/api/pin/?username=katrine-daniel&repo=TalentNest&theme=radical&hide_border=true&bg_color=0D1117" alt="TalentNest"></a>
-  <a href="https://github.com/katrine-daniel/PRINT-N-CRAFT"><img src="https://github-readme-stats.vercel.app/api/pin/?username=katrine-daniel&repo=PRINT-N-CRAFT&theme=radical&hide_border=true&bg_color=0D1117" alt="Print N Craft"></a>
-  <a href="https://github.com/katrine-daniel/WirelessTCP"><img src="https://github-readme-stats.vercel.app/api/pin/?username=katrine-daniel&repo=WirelessTCP&theme=radical&hide_border=true&bg_color=0D1117" alt="WirelessTCP"></a>
-</p>
 
 | Project | What it is | Live |
 | --- | --- | --- |
