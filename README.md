@@ -18,7 +18,7 @@
 ## 👩‍💻 About Me
 
 - 💡 I build **secure, production-ready web apps** with TypeScript, React and Node.js — and design them end-to-end in Figma
-- 💼 **Software Designer** at Praxis Services Pvt. Ltd, Gurugram
+- 💼 **Software Engineer** at Praxis Services Pvt. Ltd, Gurugram
 - 🎓 **B.Tech in Computer Science** (iOS specialization), SGT University — 2027
 - 🧑‍🏫 Trained **50+ students** in WCAG-compliant UI/UX
 - 🎮 Also into game dev & 3D — Unity, Unreal Engine 5, Blender
