@@ -89,6 +89,7 @@
 
 | Project | What it is | Live |
 | --- | --- | --- |
+| 📦 [**StockPulse**](https://github.com/katrine-daniel/stockpulse) | Full-stack retail inventory app — live stock at nearby stores, pickup reservations that never oversell (500 concurrent requests, 0 oversold), retailer sign-in with roles, live updates via SSE · React, Fastify, SQLite · 58 tests | [Demo](https://katrine-daniel.github.io/stockpulse/) |
 | 🧳 [**OPERAFlow**](https://github.com/katrine-daniel/OPERAFlow) | Travel operations platform — booking registry, ops reports, supplier follow-ups, RBAC & audit log · 145 + 9 E2E tests | [Demo](https://katrine-daniel.github.io/OPERAFlow/) |
 | 👥 [**PeopleOS (TalentNest)**](https://github.com/katrine-daniel/TalentNest) | HR platform — employee records, service desk, leave approvals, onboarding, analytics | [Demo](https://katrine-daniel.github.io/TalentNest/) |
 | 🖨️ [**Print N Craft**](https://github.com/katrine-daniel/PRINT-N-CRAFT) | Printing business site with an estimate calculator that sends quotes to WhatsApp | [Site](https://print-n-craft.vercel.app) |
