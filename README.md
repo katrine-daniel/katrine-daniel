@@ -10,43 +10,37 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/katrine-daniel"><img src="https://img.shields.io/badge/LinkedIn-Connect-3B7BFF?style=flat-square&labelColor=0A1533" alt="LinkedIn"></a>
-  <a href="https://katrine-daniel.github.io/Katrine-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Play-3B7BFF?style=flat-square&labelColor=0A1533" alt="Portfolio"></a>
+  <a href="https://katrine-daniel.github.io/Katrine-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-View-3B7BFF?style=flat-square&labelColor=0A1533" alt="Portfolio"></a>
   <a href="mailto:alicekatrine23@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-3B7BFF?style=flat-square&labelColor=0A1533" alt="Email"></a>
 </p>
 
-## <img src="assets/icon-hero.svg" height="30" alt=""> About Me
+## About Me
 
 I'm **Katrine Daniel**, a **software engineer and game developer** based in Gurugram, India.
 
-By day I build **secure, production-ready web apps** with TypeScript, React and Node.js at **Praxis Services**, designing them end to end in Figma. The rest of the time I make **games and 3D worlds** in Unity, Unreal Engine 5 and Blender.
+I build **secure, production-ready web apps** with TypeScript, React and Node.js at **Praxis Services**, designing them end to end in Figma. I also make **games and 3D worlds** in Unity, Unreal Engine 5 and Blender.
 
 I'm also studying for a **B.Tech in Computer Science** (iOS specialization) at SGT University, class of 2027.
 
 <p align="center">
-  <img src="assets/classes.svg" width="100%" alt="Three classes: Engineer, Game Dev and Designer, with the tools used for each">
+  <img src="assets/roles.svg" width="100%" alt="Software Engineer and Game Developer, with the tools used for each">
 </p>
 
-## <img src="assets/icon-robot.svg" height="30" alt=""> Inventory
+## Tech Stack
 
-**Languages**
+<table align="center">
+<tr><th width="50%">Software</th><th width="50%">Games, 3D &amp; Design</th></tr>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?theme=dark&perline=5&i=ts,js,python,react,nextjs,nodejs,nestjs,tailwind,postgres,docker" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, NestJS, Tailwind CSS, PostgreSQL, Docker"></td>
+<td align="center"><img src="https://skillicons.dev/icons?theme=dark&perline=5&i=unity,unreal,blender,cs,cpp,figma,xd" alt="Unity, Unreal Engine, Blender, C#, C++, Figma, Adobe XD"></td>
+</tr>
+</table>
 
-<img src="https://skillicons.dev/icons?i=ts,js,python,cs,cpp,c,java,html,css&theme=dark" height="44" alt="TypeScript, JavaScript, Python, C#, C++, C, Java, HTML5, CSS3">
-
-**Game Dev, 3D & Design**
-
-<img src="https://skillicons.dev/icons?i=unity,unreal,blender,figma,xd&theme=dark" height="44" alt="Unity, Unreal Engine, Blender, Figma, Adobe XD">
-
-**Frontend & Backend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,nestjs,prisma,postgres,supabase&theme=dark" height="44" alt="React, Next.js, Tailwind CSS, Node.js, NestJS, Prisma, PostgreSQL, Supabase">
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vscode&theme=dark" height="44" alt="Git, GitHub, GitHub Actions, Docker, VS Code">
+<p align="center"><b>Also:</b> C · Java · HTML5 · CSS3 · Prisma · Supabase · Git · GitHub Actions · VS Code</p>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-## <img src="assets/icon-knight.svg" height="30" alt=""> Main Quests: Software
+## <img src="assets/icon-code.svg" height="28" alt=""> Software Projects
 
 <p align="center">
   <a href="https://github.com/katrine-daniel/FraudShield"><img src="assets/card-fraudshield.svg" width="49%" alt="FraudShield: real-time payment fraud detection"></a>
@@ -68,7 +62,7 @@ I'm also studying for a **B.Tech in Computer Science** (iOS specialization) at S
 </p>
 
 <details>
-<summary><b>Side quests: more projects</b></summary>
+<summary><b>More software projects</b></summary>
 <br>
 
 | Project | What it is | Link |
@@ -80,7 +74,7 @@ I'm also studying for a **B.Tech in Computer Science** (iOS specialization) at S
 </details>
 
 <details>
-<summary><b>Quest log: technical highlights</b></summary>
+<summary><b>Technical highlights</b></summary>
 <br>
 
 - **FraudShield:** 0.65 ms p99 decision latency, with new models rolled out through shadow mode and a gradual canary. All data is simulated.
@@ -89,7 +83,7 @@ I'm also studying for a **B.Tech in Computer Science** (iOS specialization) at S
 
 </details>
 
-## <img src="assets/icon-pad.svg" height="26" alt=""> Game Worlds
+## <img src="assets/icon-pad.svg" height="26" alt=""> Game Projects
 
 <p align="center">
   <a href="https://katrine-daniel.github.io/Katrine-Portfolio/unreal%20engine/unreal-project.html?project=flappy-bird"><img src="assets/game-flappy.svg" width="49%" alt="Flappy Bird: 3D arcade remake"></a>
@@ -101,13 +95,13 @@ I'm also studying for a **B.Tech in Computer Science** (iOS specialization) at S
 </p>
 
 <p align="center">
-  Bonus level: <a href="https://katrine-daniel.github.io/Katrine-Portfolio/unreal%20engine/unreal-project.html?project=tennis">Tennis</a>, a 2D game built with Blueprints only ·
+  Also: <a href="https://katrine-daniel.github.io/Katrine-Portfolio/unreal%20engine/unreal-project.html?project=tennis">Tennis</a>, a 2D game built with Blueprints only ·
   <a href="https://katrine-daniel.github.io/Katrine-Portfolio/">See the full game portfolio</a>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-## <img src="assets/icon-coin.svg" height="26" alt=""> Player Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=katrine-daniel&theme=algolia" width="100%" alt="GitHub contribution graph">
@@ -121,5 +115,5 @@ I'm also studying for a **B.Tech in Computer Science** (iOS specialization) at S
 <p align="center"><b>Open to software engineering, frontend and game development roles.</b></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/katrine-daniel"><img src="assets/footer.svg" width="100%" alt="Thanks for playing! Connect with me on LinkedIn"></a>
+  <a href="https://katrine-daniel.github.io/Katrine-Portfolio/"><img src="assets/footer.svg" width="100%" alt="Thanks for playing! See my portfolio"></a>
 </p>
