@@ -108,10 +108,6 @@ I'm a **final-year B.Tech Computer Science** student at SGT University.
 ## GitHub Stats
 
 <p align="center">
-  <a href="https://github.com/katrine-daniel"><img src="assets/contributions.svg" width="100%" alt="GitHub contributions in the last year, drawn as a pixel city and a daily heatmap"></a>
-</p>
-
-<p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=katrine-daniel&theme=algolia" width="49%" alt="GitHub stats">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=katrine-daniel&theme=algolia" width="49%" alt="Top languages by repository">
 </p>
