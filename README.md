@@ -1,105 +1,125 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,50:2563EB,100:0EA5E9&height=220&section=header&text=Hi,%20I'm%20Katrine%20Daniel&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer&descSize=18&descAlignY=56&animation=fadeIn" alt="Hi, I'm Katrine Daniel" width="100%">
+  <img src="assets/banner.svg" width="100%" alt="Katrine Daniel, Software Engineer and Game Developer">
 </p>
 
 <p align="center">
-  <a href="https://github.com/katrine-daniel">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=C084FC&center=true&vCenter=true&width=560&lines=Building+secure%2C+production-ready+web+apps;TypeScript+%C2%B7+React+%C2%B7+Node.js+%C2%B7+NestJS;Designing+end-to-end+in+Figma;%F0%9F%93%8D+Gurugram%2C+India+%C2%B7+%40+Praxis+Services" alt="Typing intro">
-  </a>
+  <img src="https://img.shields.io/badge/Software_Engineer-Praxis_Services-2F58C9?style=flat-square&labelColor=0A1533" alt="Software Engineer at Praxis Services">
+  <img src="https://img.shields.io/badge/B.Tech_CSE-SGT_University-2F58C9?style=flat-square&labelColor=0A1533" alt="B.Tech CSE, SGT University">
+  <img src="https://img.shields.io/badge/Mode-Code_•_Build_•_Play-2F58C9?style=flat-square&labelColor=0A1533" alt="Code, Build, Play">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/katrine-daniel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://katrine-daniel.github.io/Katrine-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/katrine-daniel"><img src="https://img.shields.io/badge/LinkedIn-Connect-3B7BFF?style=flat-square&labelColor=0A1533" alt="LinkedIn"></a>
+  <a href="https://katrine-daniel.github.io/Katrine-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Play-3B7BFF?style=flat-square&labelColor=0A1533" alt="Portfolio"></a>
+  <a href="mailto:alicekatrine23@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-3B7BFF?style=flat-square&labelColor=0A1533" alt="Email"></a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
+## <img src="assets/icon-hero.svg" height="30" alt=""> About Me
 
-## 👩‍💻 About Me
+I'm **Katrine Daniel**, a **software engineer and game developer** based in Gurugram, India.
 
-- 💡 I build **secure, production-ready web apps** with TypeScript, React and Node.js — and design them end-to-end in Figma
-- 💼 **Software Engineer** at Praxis Services Pvt. Ltd, Gurugram
-- 🎓 **B.Tech in Computer Science** (iOS specialization), SGT University — 2027
-- 🎮 Also into game dev & 3D — Unity, Unreal Engine 5, Blender
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/katrine-daniel) or [email](mailto:alicekatrine23@gmail.com)
+By day I build **secure, production-ready web apps** with TypeScript, React and Node.js at **Praxis Services**, designing them end to end in Figma. The rest of the time I make **games and 3D worlds** in Unity, Unreal Engine 5 and Blender.
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
+I'm also studying for a **B.Tech in Computer Science** (iOS specialization) at SGT University, class of 2027.
 
-## ⚡ Tech Stack
-
-<p align="center"><b>Languages</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" title="TypeScript" alt="TypeScript">
-  <img src="https://skillicons.dev/icons?i=js" width="48" height="48" title="JavaScript" alt="JavaScript">
-  <img src="https://skillicons.dev/icons?i=python" width="48" height="48" title="Python" alt="Python">
-  <img src="https://skillicons.dev/icons?i=html" width="48" height="48" title="HTML5" alt="HTML5">
-  <img src="https://skillicons.dev/icons?i=css" width="48" height="48" title="CSS3" alt="CSS3">
-  <img src="https://skillicons.dev/icons?i=c" width="48" height="48" title="C" alt="C">
-  <img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" title="C++" alt="C++">
-  <img src="https://skillicons.dev/icons?i=java" width="48" height="48" title="Java" alt="Java">
+  <img src="assets/classes.svg" width="100%" alt="Three classes: Engineer, Game Dev and Designer, with the tools used for each">
 </p>
 
-<p align="center"><b>Frontend &amp; Backend</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react" width="48" height="48" title="React" alt="React">
-  <img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" title="Next.js" alt="Next.js">
-  <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" title="Tailwind CSS" alt="Tailwind CSS">
-  <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" title="Node.js" alt="Node.js">
-  <img src="https://skillicons.dev/icons?i=nestjs" width="48" height="48" title="NestJS" alt="NestJS">
-  <img src="https://skillicons.dev/icons?i=prisma" width="48" height="48" title="Prisma" alt="Prisma">
-  <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" title="PostgreSQL" alt="PostgreSQL">
-  <img src="https://skillicons.dev/icons?i=supabase" width="48" height="48" title="Supabase" alt="Supabase">
-</p>
+## <img src="assets/icon-robot.svg" height="30" alt=""> Inventory
 
-<p align="center"><b>Tools, Design &amp; 3D</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git" width="48" height="48" title="Git" alt="Git">
-  <img src="https://skillicons.dev/icons?i=github" width="48" height="48" title="GitHub" alt="GitHub">
-  <img src="https://skillicons.dev/icons?i=githubactions" width="48" height="48" title="GitHub Actions" alt="GitHub Actions">
-  <img src="https://skillicons.dev/icons?i=docker" width="48" height="48" title="Docker" alt="Docker">
-  <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" title="VS Code" alt="VS Code">
-  <img src="https://skillicons.dev/icons?i=figma" width="48" height="48" title="Figma" alt="Figma">
-  <img src="https://skillicons.dev/icons?i=xd" width="48" height="48" title="Adobe XD" alt="Adobe XD">
-  <img src="https://skillicons.dev/icons?i=unity" width="48" height="48" title="Unity" alt="Unity">
-  <img src="https://skillicons.dev/icons?i=unreal" width="48" height="48" title="Unreal Engine" alt="Unreal Engine">
-  <img src="https://skillicons.dev/icons?i=blender" width="48" height="48" title="Blender" alt="Blender">
-</p>
+**Languages**
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
+<img src="https://skillicons.dev/icons?i=ts,js,python,cs,cpp,c,java,html,css&theme=dark" height="44" alt="TypeScript, JavaScript, Python, C#, C++, C, Java, HTML5, CSS3">
 
-## 📊 GitHub Stats
+**Game Dev, 3D & Design**
+
+<img src="https://skillicons.dev/icons?i=unity,unreal,blender,figma,xd&theme=dark" height="44" alt="Unity, Unreal Engine, Blender, Figma, Adobe XD">
+
+**Frontend & Backend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,nestjs,prisma,postgres,supabase&theme=dark" height="44" alt="React, Next.js, Tailwind CSS, Node.js, NestJS, Prisma, PostgreSQL, Supabase">
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vscode&theme=dark" height="44" alt="Git, GitHub, GitHub Actions, Docker, VS Code">
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## <img src="assets/icon-knight.svg" height="30" alt=""> Main Quests: Software
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=katrine-daniel&theme=tokyonight" width="100%" alt="GitHub profile details">
+  <a href="https://github.com/katrine-daniel/FraudShield"><img src="assets/card-fraudshield.svg" width="49%" alt="FraudShield: real-time payment fraud detection"></a>
+  <a href="https://github.com/katrine-daniel/stockpulse"><img src="assets/card-stockpulse.svg" width="49%" alt="StockPulse: live retail stock and pickup reservations"></a>
+  <a href="https://github.com/katrine-daniel/OPERAFlow"><img src="assets/card-operaflow.svg" width="49%" alt="OPERAFlow: travel operations platform"></a>
+  <a href="https://github.com/katrine-daniel/TalentNest"><img src="assets/card-peopleos.svg" width="49%" alt="PeopleOS (TalentNest): HR platform"></a>
+  <a href="https://github.com/katrine-daniel/tallyo"><img src="assets/card-tallyo.svg" width="49%" alt="Tallyo: small-business accounting in the browser"></a>
+  <a href="https://github.com/katrine-daniel/ledgerdesk-uk"><img src="assets/card-ledgerdesk.svg" width="49%" alt="LedgerDesk UK: desktop bookkeeping practice software"></a>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=katrine-daniel&theme=tokyonight" height="165" alt="GitHub stats">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=katrine-daniel&theme=tokyonight" height="165" alt="Top languages by repo">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=katrine-daniel&theme=tokyonight" height="165" alt="Top languages by commit">
+  <b>Live demos:</b>
+  <a href="https://katrine-daniel.github.io/FraudShield/">FraudShield</a> ·
+  <a href="https://katrine-daniel.github.io/stockpulse/">StockPulse</a> ·
+  <a href="https://katrine-daniel.github.io/OPERAFlow/">OPERAFlow</a> ·
+  <a href="https://katrine-daniel.github.io/TalentNest/">PeopleOS</a> ·
+  <a href="https://katrine-daniel.github.io/tallyo/">Tallyo</a> ·
+  <a href="https://katrine-daniel.github.io/ledgerdesk-uk/">LedgerDesk UK</a>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=katrine-daniel&theme=radical&hide_border=true&background=0D1117" alt="GitHub streak stats">
-</p>
+<details>
+<summary><b>Side quests: more projects</b></summary>
+<br>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
-
-## 🚀 Featured Projects
-
-| Project | What it is | Live |
+| Project | What it is | Link |
 | --- | --- | --- |
-| 📦 [**StockPulse**](https://github.com/katrine-daniel/stockpulse) | Full-stack retail inventory app — live stock at nearby stores, pickup reservations that never oversell (500 concurrent requests, 0 oversold), retailer sign-in with roles, live updates via SSE · React, Fastify, SQLite · 58 tests | [Demo](https://katrine-daniel.github.io/stockpulse/) |
-| 🧳 [**OPERAFlow**](https://github.com/katrine-daniel/OPERAFlow) | Travel operations platform — booking registry, ops reports, supplier follow-ups, RBAC & audit log · 145 + 9 E2E tests | [Demo](https://katrine-daniel.github.io/OPERAFlow/) |
-| 👥 [**PeopleOS (TalentNest)**](https://github.com/katrine-daniel/TalentNest) | HR platform — employee records, service desk, leave approvals, onboarding, analytics | [Demo](https://katrine-daniel.github.io/TalentNest/) |
-| 🖨️ [**Print N Craft**](https://github.com/katrine-daniel/PRINT-N-CRAFT) | Printing business site with an estimate calculator that sends quotes to WhatsApp | [Site](https://print-n-craft.vercel.app) |
-| 📡 [**Mobility-Aware WSN**](https://github.com/katrine-daniel/WirelessTCP) | Sensor network simulator with ML link-failure prediction and a live dashboard | — |
-| 🎨 [**Portfolio**](https://github.com/katrine-daniel/Katrine-Portfolio) | Game dev & design portfolio — Unity, Unreal Engine 5, Blender, UI/UX | [Site](https://katrine-daniel.github.io/Katrine-Portfolio/) |
+| [**InvoiceDesk**](https://github.com/katrine-daniel/InvoiceDesk) | Invoice tracking for small businesses in India, in early development | [Repo](https://github.com/katrine-daniel/InvoiceDesk) |
+| [**Print N Craft**](https://github.com/katrine-daniel/PRINT-N-CRAFT) | Printing business site with an estimate calculator that sends quotes to WhatsApp | [Site](https://print-n-craft.vercel.app) |
+| [**Mobility-Aware WSN**](https://github.com/katrine-daniel/WirelessTCP) | Sensor network simulator with ML link-failure prediction and a live dashboard | [Repo](https://github.com/katrine-daniel/WirelessTCP) |
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
+</details>
 
-<p align="center"><i>✨ Open to software engineering and frontend roles — feel free to reach out! ✨</i></p>
+<details>
+<summary><b>Quest log: technical highlights</b></summary>
+<br>
+
+- **FraudShield:** 0.65 ms p99 decision latency, with new models rolled out through shadow mode and a gradual canary. All data is simulated.
+- **StockPulse:** 500 concurrent reservation requests with 0 oversold, covered by 58 tests.
+- **OPERAFlow:** role-based access and an audit log, covered by 145 tests plus 9 end-to-end tests.
+
+</details>
+
+## <img src="assets/icon-pad.svg" height="26" alt=""> Game Worlds
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:2563EB,100:1E3A8A&height=120&section=footer" alt="" width="100%">
+  <a href="https://katrine-daniel.github.io/Katrine-Portfolio/unreal%20engine/unreal-project.html?project=flappy-bird"><img src="assets/game-flappy.svg" width="49%" alt="Flappy Bird: 3D arcade remake"></a>
+  <a href="https://katrine-daniel.github.io/Katrine-Portfolio/unreal%20engine/unreal-project.html?project=off-roading"><img src="assets/game-offroading.svg" width="49%" alt="Off Roading: 4x4 vehicle physics prototype"></a>
+  <a href="https://katrine-daniel.github.io/Katrine-Portfolio/unreal%20engine/unreal-project.html?project=pacman"><img src="assets/game-pacman.svg" width="49%" alt="Pacman: neon arcade remake with ghost AI"></a>
+  <a href="https://katrine-daniel.github.io/Katrine-Portfolio/unreal%20engine/unreal-project.html?project=mountains-ue"><img src="assets/game-mountains.svg" width="49%" alt="Mountains: open-world alpine landscape"></a>
+  <a href="https://katrine-daniel.github.io/Katrine-Portfolio/unreal%20engine/unreal-project.html?project=dungeon"><img src="assets/game-dungeon.svg" width="49%" alt="Dungeon: action RPG prototype"></a>
+  <a href="https://katrine-daniel.github.io/Katrine-Portfolio/unreal%20engine/unreal-project.html?project=forest"><img src="assets/game-forest.svg" width="49%" alt="Forest: wilderness environment"></a>
+</p>
+
+<p align="center">
+  Bonus level: <a href="https://katrine-daniel.github.io/Katrine-Portfolio/unreal%20engine/unreal-project.html?project=tennis">Tennis</a>, a 2D game built with Blueprints only ·
+  <a href="https://katrine-daniel.github.io/Katrine-Portfolio/">See the full game portfolio</a>
+</p>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## <img src="assets/icon-coin.svg" height="26" alt=""> Player Stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=katrine-daniel&theme=algolia" width="100%" alt="GitHub contribution graph">
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=katrine-daniel&theme=algolia" width="49%" alt="GitHub stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=katrine-daniel&theme=algolia" width="49%" alt="Top languages by repository">
+</p>
+
+<p align="center"><b>Open to software engineering, frontend and game development roles.</b></p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/katrine-daniel"><img src="assets/footer.svg" width="100%" alt="Thanks for playing! Connect with me on LinkedIn"></a>
 </p>
