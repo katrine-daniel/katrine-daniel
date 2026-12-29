@@ -47,22 +47,22 @@ I'm a **final-year B.Tech Computer Science** student at SGT University.
 ## <img src="assets/icon-code.svg" height="28" alt=""> Software Projects
 
 <p align="center">
-  <a href="https://github.com/katrine-daniel/FraudShield"><img src="assets/card-fraudshield.svg" width="49%" alt="FraudShield: real-time payment fraud detection"></a>
-  <a href="https://github.com/katrine-daniel/stockpulse"><img src="assets/card-stockpulse.svg" width="49%" alt="StockPulse: live retail stock and pickup reservations"></a>
-  <a href="https://github.com/katrine-daniel/OPERAFlow"><img src="assets/card-operaflow.svg" width="49%" alt="OPERAFlow: travel operations platform"></a>
-  <a href="https://github.com/katrine-daniel/TalentNest"><img src="assets/card-peopleos.svg" width="49%" alt="PeopleOS (TalentNest): HR platform"></a>
-  <a href="https://github.com/katrine-daniel/tallyo"><img src="assets/card-tallyo.svg" width="49%" alt="Tallyo: small-business accounting in the browser"></a>
-  <a href="https://github.com/katrine-daniel/ledgerdesk-uk"><img src="assets/card-ledgerdesk.svg" width="49%" alt="LedgerDesk UK: desktop bookkeeping practice software"></a>
+  <a href="https://katrine-daniel.github.io/FraudShield/"><img src="assets/card-fraudshield.svg" width="49%" alt="FraudShield: real-time payment fraud detection"></a>
+  <a href="https://katrine-daniel.github.io/stockpulse/"><img src="assets/card-stockpulse.svg" width="49%" alt="StockPulse: live retail stock and pickup reservations"></a>
+  <a href="https://katrine-daniel.github.io/OPERAFlow/"><img src="assets/card-operaflow.svg" width="49%" alt="OPERAFlow: travel operations platform"></a>
+  <a href="https://katrine-daniel.github.io/TalentNest/"><img src="assets/card-peopleos.svg" width="49%" alt="PeopleOS (TalentNest): HR platform"></a>
+  <a href="https://katrine-daniel.github.io/tallyo/"><img src="assets/card-tallyo.svg" width="49%" alt="Tallyo: small-business accounting in the browser"></a>
+  <a href="https://katrine-daniel.github.io/ledgerdesk-uk/"><img src="assets/card-ledgerdesk.svg" width="49%" alt="LedgerDesk UK: desktop bookkeeping practice software"></a>
 </p>
 
 <p align="center">
-  <b>Live demos:</b>
-  <a href="https://katrine-daniel.github.io/FraudShield/">FraudShield</a> ·
-  <a href="https://katrine-daniel.github.io/stockpulse/">StockPulse</a> ·
-  <a href="https://katrine-daniel.github.io/OPERAFlow/">OPERAFlow</a> ·
-  <a href="https://katrine-daniel.github.io/TalentNest/">PeopleOS</a> ·
-  <a href="https://katrine-daniel.github.io/tallyo/">Tallyo</a> ·
-  <a href="https://katrine-daniel.github.io/ledgerdesk-uk/">LedgerDesk UK</a>
+  <b>Source code:</b>
+  <a href="https://github.com/katrine-daniel/FraudShield">FraudShield</a> ·
+  <a href="https://github.com/katrine-daniel/stockpulse">StockPulse</a> ·
+  <a href="https://github.com/katrine-daniel/OPERAFlow">OPERAFlow</a> ·
+  <a href="https://github.com/katrine-daniel/TalentNest">PeopleOS</a> ·
+  <a href="https://github.com/katrine-daniel/tallyo">Tallyo</a> ·
+  <a href="https://github.com/katrine-daniel/ledgerdesk-uk">LedgerDesk UK</a>
 </p>
 
 <details>
@@ -108,7 +108,7 @@ I'm a **final-year B.Tech Computer Science** student at SGT University.
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=katrine-daniel&theme=algolia" width="100%" alt="GitHub contribution graph">
+  <a href="https://github.com/katrine-daniel"><img src="assets/contributions.svg" width="100%" alt="GitHub contributions in the last year, drawn as a pixel city and a daily heatmap"></a>
 </p>
 
 <p align="center">
