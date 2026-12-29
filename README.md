@@ -16,7 +16,7 @@
 
 ## About Me
 
-I'm **Katrine Daniel**, a **software engineer and game developer** based in Gurugram, India.
+I'm **Katrine Daniel**, a **software engineer and game developer** based in Delhi, India.
 
 I build **secure, production-ready web apps** with TypeScript, React and Node.js at **Praxis Services**, designing them end to end in Figma. I also make **games and 3D worlds** in Unity, Unreal Engine 5 and Blender.
 
