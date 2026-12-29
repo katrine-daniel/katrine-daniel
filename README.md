@@ -18,9 +18,13 @@
 
 I'm **Katrine Daniel**, a **software engineer and game developer** based in Delhi, India.
 
-I build **secure, production-ready web apps** with TypeScript, React and Node.js at **Praxis Services**, designing them end to end in Figma. I also make **games and 3D worlds** in Unity, Unreal Engine 5 and Blender.
+I build **secure, production-ready web apps** with TypeScript, React and Node.js at **Praxis Services**.
 
-I'm also studying for a **B.Tech in Computer Science** (iOS specialization) at SGT University, class of 2027.
+I work **hands-on in the code**, building features and making changes myself.
+
+I also make **games and 3D worlds** in Unity, Unreal Engine 5 and Blender.
+
+I'm a **final-year B.Tech Computer Science** student at SGT University.
 
 <p align="center">
   <img src="assets/roles.svg" width="100%" alt="Software Engineer and Game Developer, with the tools used for each">
